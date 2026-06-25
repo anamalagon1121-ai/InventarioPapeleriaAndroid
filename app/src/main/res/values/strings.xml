@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">InventarioPapeleria</string>
+    <string name="generaci_n_de_reportes">Generación de Reportes</string>
+    <string name="volver_al_men">Volver al menú</string>
+</resources>

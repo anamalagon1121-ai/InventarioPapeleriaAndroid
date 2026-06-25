@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/txtTituloReportes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Generación de Reportes"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnReporteInventario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reporte de Inventario"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnReporteVentas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reporte de Ventas"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnVolverMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver al menú"/>
+
+</LinearLayout>
